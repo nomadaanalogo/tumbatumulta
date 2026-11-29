@@ -37,12 +37,15 @@ errors, and (for content/layout changes) spot-checking the rendered HTML in `dis
   `src/pages/blog/[slug].astro` uses `getStaticPaths()` over `getCollection('blog')` and renders each
   entry through `ArticleLayout`. `src/pages/blog/index.astro` groups posts by category for the index.
 - **Layouts**: `BaseLayout.astro` is the HTML shell (meta/OG tags, canonical URL, optional JSON-LD via a
-  `jsonLd` prop, optional AdSense loader script). `ArticleLayout.astro` wraps it for blog posts: adds the
+  `jsonLd` prop, a static AdSense `<script>` in `<head>` on every page — Google needs it there, ungated by
+  cookie consent, to verify the site; GA stays consent-gated). `ArticleLayout.astro` wraps it for blog posts: adds the
   `Article` JSON-LD, breadcrumb, prose styling (`prose dark:prose-invert`), an `<AdSlot>` before and after
   the content, and an `<AnalyzeCTA>` pointing at `/analiza-tu-multa/`.
+- **AdSense client ID** lives in `src/consts.ts` (`ADSENSE_CLIENT_ID`, overridable by
+  `PUBLIC_ADSENSE_CLIENT_ID`); it is public, not a secret.
 - **AdSlot component** (`src/components/AdSlot.astro`): renders nothing at all — no placeholder box,
-  no broken markup — when `PUBLIC_ADSENSE_CLIENT_ID` is unset. This is intentional so the site looks
-  complete before AdSense approval. Its prop is named `adSlot`, not `slot`, because `slot` is an Astro
+  no broken markup — while its `AD_SLOTS` entry in `src/consts.ts` is still a `REPLACE_WITH_...`
+  placeholder. This is intentional so the site looks complete until real ad units are created. Its prop is named `adSlot`, not `slot`, because `slot` is an Astro
   reserved attribute for named-slot content projection and collides with it.
 - **Dark mode**: no toggle, no JS — relies on Tailwind v4's default `prefers-color-scheme` media-query
   `dark:` variant plus the typography plugin's `dark:prose-invert`. Don't introduce a `.dark` class
@@ -81,5 +84,5 @@ the public-facing wording is different:
 ## Deploy
 
 Static output, no special config needed for Vercel/Netlify. Before going live: set the real domain in
-`astro.config.mjs` (`site`), set `PUBLIC_ADSENSE_CLIENT_ID` in the deployment's env vars once AdSense is
-approved, and replace the placeholder comment in `public/ads.txt` with the real line Google provides.
+`astro.config.mjs` (`site`). AdSense is already wired (client ID in `src/consts.ts`, real line in
+`public/ads.txt`); once ad units are approved, replace the `REPLACE_WITH_...` IDs in `AD_SLOTS`.

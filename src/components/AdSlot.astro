@@ -1,4 +1,5 @@
 ---
+import { ADSENSE_CLIENT_ID } from '../consts';
 interface Props {
   adSlot: string;
   format?: string;
@@ -6,7 +7,7 @@ interface Props {
 }
 
 const { adSlot, format = 'auto', class: className = '' } = Astro.props;
-const client = import.meta.env.PUBLIC_ADSENSE_CLIENT_ID;
+const client = ADSENSE_CLIENT_ID;
 const hasRealSlot = Boolean(adSlot) && !adSlot.startsWith('REPLACE_WITH');
 ---
 
