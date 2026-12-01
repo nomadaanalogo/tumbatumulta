@@ -3,7 +3,7 @@ title: "Prescripción de multas de tránsito en Colombia: plazos y cómo alegarl
 description: "¿Cuánto tiempo tiene que pasar para que una multa de tránsito prescriba en Colombia? Te explicamos el plazo de 3 años y cómo hacer valer la prescripción."
 category: "Conceptos clave"
 order: 2
-updatedDate: 2026-07-17
+updatedDate: 2026-12-01
 ---
 
 **Una multa de tránsito en Colombia prescribe a los 3 años de ocurrida la infracción, siempre que la autoridad no haya notificado válidamente un mandamiento de pago dentro de ese plazo.** Es una de las preguntas que más se repite en los grupos de Facebook y en Google: "¿las multas de tránsito prescriben?". La respuesta corta es **sí**, pero con condiciones que vale la pena conocer antes de asumir que ya no debes nada.
@@ -23,6 +23,22 @@ Por eso no basta con mirar solo la fecha del comparendo. Hay que verificar:
 1. **La fecha exacta de la infracción.**
 2. Si existe un mandamiento de pago, **la fecha en que realmente te lo notificaron** (no la fecha en que lo expidieron, sino cuándo llegó a ti de forma válida).
 3. Si la notificación del mandamiento fue **defectuosa** (dirección equivocada, nunca llegó), ese defecto puede ser, a su vez, un argumento adicional a tu favor.
+
+## Expedido no es notificado: un ejemplo real
+
+Este detalle parece técnico, pero puede decidir el caso entero. Mira esta cronología de un caso real que terminó con la prescripción reconocida:
+
+| Fecha | Qué pasó |
+|---|---|
+| 17/11/2018 | Infracción (comparendo) |
+| 31/12/2018 | Resolución sancionatoria expedida |
+| 19/08/2021 | Mandamiento de pago **expedido** |
+| 14/09/2021 | Citación para notificarlo ("dirección incompleta") |
+| 30/11/2021 | Mandamiento de pago **notificado** por aviso |
+
+La cuenta es sencilla: 17/11/2018 + 3 años = **17/11/2021**. La autoridad **expidió** el mandamiento de pago a tiempo, pero lo **notificó** después de esa fecha. Y lo que interrumpe la prescripción es la notificación, no la expedición. Cuando por fin notificó, la prescripción ya se había cumplido, y no había ningún plazo que interrumpir.
+
+La lección: **antes de buscar errores de forma o documentos faltantes, arma la línea de tiempo y haz la cuenta.** Separa siempre la fecha en que se expidió cada acto de la fecha en que te lo notificaron. Muchas veces el argumento más fuerte no es un defecto, sino una fecha que llegó tarde. Nuestro [prompt de análisis con IA](/analiza-tu-multa/) hace este cálculo como primer paso.
 
 ## Cómo se alega la prescripción en la práctica
 
